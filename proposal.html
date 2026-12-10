@@ -18,12 +18,14 @@
     }
     h1 { margin: 0 0 18px; font-size: 28px; color: #17243a; }
     p { font-size: 17px; line-height: 1.7; margin: 0 0 18px; }
-    .portfolio {
-      display: inline-block; margin-top: 4px; padding: 12px 18px;
-      border-radius: 8px; background: #2457d6; color: #fff;
-      text-decoration: none; font-weight: 600;
+    .portfolio, .contact {
+      display: inline-block; margin: 4px 8px 0 0; padding: 12px 18px;
+      border-radius: 8px; text-decoration: none; font-weight: 600;
     }
+    .portfolio { background: #2457d6; color: #fff; }
     .portfolio:hover { background: #1946b8; }
+    .contact { background: #e9eef9; color: #243047; }
+    .contact:hover { background: #dce5f5; }
     @media (max-width: 520px) {
       .card { padding: 28px 22px; }
       h1 { font-size: 24px; }
@@ -41,11 +43,12 @@
       For your reference, I've included my portfolio link below so you can
       review my work and experience.
     </p>
-    <a class="portfolio"
-       href="https://rk739396.github.io/raghav_kumar_portfolio/"
-       target="_blank" rel="noopener noreferrer">
-      View My Portfolio
-    </a>
+    <p>
+      <a class="portfolio"
+         href="https://rk739396.github.io/raghav_kumar_portfolio/"
+         target="_blank" rel="noopener noreferrer">View My Portfolio</a>
+      <a class="contact" href="tel:+918743964424">Call: 8743964424</a>
+    </p>
   </main>
 </body>
 </html>
