@@ -1,54 +1,147 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Project Collaboration Request</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; display: grid; place-items: center;
-      padding: 24px; font-family: Arial, Helvetica, sans-serif;
-      background: #f3f6fb; color: #243047;
-    }
-    .card {
-      width: 100%; max-width: 680px; padding: 42px; background: #fff;
-      border: 1px solid #e5eaf2; border-radius: 16px;
-      box-shadow: 0 12px 35px rgba(31,49,78,.08);
-    }
-    h1 { margin: 0 0 18px; font-size: 28px; color: #17243a; }
-    p { font-size: 17px; line-height: 1.7; margin: 0 0 18px; }
-    .portfolio, .contact {
-      display: inline-block; margin: 4px 8px 0 0; padding: 12px 18px;
-      border-radius: 8px; text-decoration: none; font-weight: 600;
-    }
-    .portfolio { background: #2457d6; color: #fff; }
-    .portfolio:hover { background: #1946b8; }
-    .contact { background: #e9eef9; color: #243047; }
-    .contact:hover { background: #dce5f5; }
-    @media (max-width: 520px) {
-      .card { padding: 28px 22px; }
-      h1 { font-size: 24px; }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Collaboration Request</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f6fb;
+            color: #243047;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 680px;
+            padding: 42px;
+            background: #fff;
+            border: 1px solid #e5eaf2;
+            border-radius: 16px;
+            box-shadow: 0 12px 35px rgba(31, 49, 78, .08);
+        }
+
+        h1 {
+            margin: 0 0 18px;
+            font-size: 28px;
+            color: #17243a;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.7;
+            margin: 0 0 18px;
+        }
+
+        .portfolio,
+        .contact,
+        .whatsapp {
+            display: inline-block;
+            margin: 4px 8px 0 0;
+            padding: 12px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        /* Portfolio Button */
+        .portfolio {
+            background: #2457d6;
+            color: #fff;
+        }
+
+        .portfolio:hover {
+            background: #1946b8;
+        }
+
+        /* Call Button */
+        .contact {
+            background: #e9eef9;
+            color: #243047;
+        }
+
+        .contact:hover {
+            background: #dce5f5;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp {
+            background: #25D366;
+            color: #fff;
+        }
+
+        .whatsapp:hover {
+            background: #1DA851;
+        }
+
+        @media (max-width: 520px) {
+            .card {
+                padding: 28px 22px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .portfolio,
+            .contact,
+            .whatsapp {
+                margin-bottom: 8px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <main class="card">
-    <h1>Looking for Project Opportunities</h1>
-    <p>
-      I'm looking for someone who can help me find suitable projects or
-      connect me with potential project opportunities.
-    </p>
-    <p>
-      For your reference, I've included my portfolio link below so you can
-      review my work and experience.
-    </p>
-    <p>
-      <a class="portfolio"
-         href="https://rk739396.github.io/raghav_kumar_portfolio/"
-         target="_blank" rel="noopener noreferrer">View My Portfolio</a>
-      <a class="contact" href="tel:+918743964424">Call: 8743964424</a>
-    </p>
-  </main>
+
+    <main class="card">
+
+        <h1>Looking for Project Opportunities</h1>
+
+        <p>
+            I'm looking for someone who can help me find suitable projects or
+            connect me with potential project opportunities.
+        </p>
+
+        <p>
+            For your reference, I've included my portfolio link below so you can
+            review my work and experience.
+        </p>
+
+        <p>
+            <a class="portfolio"
+               href="https://rk739396.github.io/raghav_kumar_portfolio/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View My Portfolio
+            </a>
+
+            <a class="contact"
+               href="tel:+918743964424">
+                Call: 8743964424
+            </a>
+
+            <a class="whatsapp"
+               href="https://wa.me/918743964424"
+               target="_blank"
+               rel="noopener noreferrer">
+                WhatsApp Me
+            </a>
+        </p>
+
+    </main>
+
 </body>
 </html>
